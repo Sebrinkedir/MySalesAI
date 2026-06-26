@@ -236,7 +236,11 @@ Potential future enhancements include:
 * Cloud deployment support
 
 ---
-
+# Authors
+* Sebrina kedir
+* Sujit Reddy
+* Hamza Boumata
+* peter nyati
 
 ---
 
